@@ -1,0 +1,101 @@
+/* ChatList styles - plain CSS, no nesting */
+.chatlist {
+  flex: 1;
+  overflow-y: auto;
+  background-color: #111928;
+  height: 100%; /* ensure it takes full height */
+  padding-bottom: 10px; /* space at bottom for last item */
+}
+
+/* Scrollbar style (optional) */
+.chatlist::-webkit-scrollbar {
+  width: 8px;
+}
+.chatlist::-webkit-scrollbar-track {
+  background: #111928;
+}
+.chatlist::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+/* Search area */
+.search {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #111928;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+/* Search bar */
+.searchBar {
+  flex: 1;
+  background-color: rgba(17, 25, 40, 0.5);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.searchBar input {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  flex: 1;
+}
+
+.searchBar img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Add icon */
+.add {
+  width: 36px;
+  height: 36px;
+  background-color: rgba(17, 25, 40, 0.5);
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Chat item */
+.item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  cursor: pointer;
+  border-bottom: 1px solid #dddddd35;
+  background-color: transparent;
+}
+
+.item img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.texts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.texts span {
+  font-weight: 500;
+  color: white;
+}
+
+.texts p {
+  font-size: 14px;
+  font-weight: 300;
+  color: #ccc;
+}
